@@ -16,3 +16,6 @@ Welcome to the study2 wiki!
   * 용어2-1
 # 문서링크
 [Test](https://github.com/hongtae1234/study2)
+
+[미생성 문서1](https://github.com/hongtae1234/study2/wiki/미생성)
+[[미생성 문서]]
